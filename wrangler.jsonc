@@ -1,6 +1,7 @@
 {
   "name": "vrc-profile",
   "compatibility_date": "2026-12-16",
+  "previews": {},
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
